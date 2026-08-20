@@ -1,0 +1,25 @@
+{
+  "name": "github_copilot_demo",
+  "version": "1.0.0",
+  "description": "This repository now includes a small FastAPI example in the `fastapi_app` folder.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JORIJUELA/github_copilot_demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JORIJUELA/github_copilot_demo/issues"
+  },
+  "homepage": "https://github.com/JORIJUELA/github_copilot_demo#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
